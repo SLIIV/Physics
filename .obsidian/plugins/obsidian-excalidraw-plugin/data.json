@@ -122,7 +122,61 @@
     "type": "excalidrawlib",
     "version": 2,
     "source": "https://github.com/zsviczian/obsidian-excalidraw-plugin/releases/tag/2.25.3",
-    "libraryItems": []
+    "libraryItems": [
+      {
+        "id": "HHlJDF0hvaHOv07YWNNAT",
+        "status": "unpublished",
+        "elements": [
+          {
+            "id": "x68_KoE3wnkdV9ufzAm4R",
+            "type": "arrow",
+            "x": -5.427484410842524,
+            "y": 43.11568157595503,
+            "width": 140.27867133102512,
+            "height": 1.4210854715202004e-14,
+            "angle": 0,
+            "strokeColor": "#1e1e1e",
+            "backgroundColor": "transparent",
+            "fillStyle": "solid",
+            "strokeWidth": 2,
+            "strokeStyle": "solid",
+            "roughness": 1,
+            "opacity": 100,
+            "groupIds": [],
+            "frameId": null,
+            "index": "aP",
+            "roundness": {
+              "type": 2
+            },
+            "seed": 159283130,
+            "version": 370,
+            "versionNonce": 54873958,
+            "isDeleted": false,
+            "boundElements": [],
+            "updated": 1796441102029,
+            "link": null,
+            "locked": false,
+            "points": [
+              [
+                0,
+                0
+              ],
+              [
+                -140.27867133102512,
+                -1.4210854715202004e-14
+              ]
+            ],
+            "startBinding": null,
+            "endBinding": null,
+            "startArrowhead": null,
+            "endArrowhead": "arrow",
+            "elbowed": false,
+            "hasTextLink": false
+          }
+        ],
+        "created": 1796441102925
+      }
+    ]
   },
   "imageElementNotice": true,
   "mdSVGwidth": 500,
